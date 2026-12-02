@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {"id": "R1", "priority": 1, "when": {"item_group": "Fasteners"},
+     "set": {"uom": "Each", "warehouse": "WH-02", "tax_code": "GST18", "hazard_class": "None"}},
+    {"id": "R2", "priority": 1, "when": {"item_group": "Bearings"},
+     "set": {"uom": "Each", "warehouse": "WH-02", "tax_code": "GST18", "hazard_class": "None"}},
+    {"id": "R3", "priority": 1, "when": {"item_group": "Seals"},
+     "set": {"uom": "Each", "warehouse": "WH-03", "tax_code": "GST18", "hazard_class": "None"}},
+    {"id": "R4", "priority": 1, "when": {"item_group": "Electrical"},
+     "set": {"uom": "Each", "warehouse": "WH-04", "tax_code": "GST18", "hazard_class": "None"}},
+    {"id": "R5", "priority": 1, "when": {"item_group": "Lubricants"},
+     "set": {"uom": "Litre", "warehouse": "WH-05", "tax_code": "GST18", "hazard_class": "Flammable"}},
+    {"id": "R6", "priority": 2, "when": {"item_group": "Raw Material", "material": "Steel"},
+     "set": {"uom": "Kg", "warehouse": "WH-01", "tax_code": "GST18", "hazard_class": "None"}}
+  ],
+  "validations": [
+    {"field": "item_code", "check": "unique"},
+    {"field": "description", "check": "not_blank"},
+    {"field": "unit_price", "check": "greater_than", "value": 0},
+    {"field": "item_group", "check": "in_list",
+     "value": ["Fasteners", "Bearings", "Seals", "Electrical", "Lubricants", "Raw Material"]}
+  ]
+}

@@ -1,0 +1,181 @@
+item_code,description,item_group,material,uom,warehouse,tax_code,hazard_class,unit_price
+RAW-0001,Steel rod 3,Raw Material,Steel,Kg,WH-01,GST18,None,371.03
+BRG-0002,Ball bearing 10,Bearings,Steel,Each,WH-02,GST18,None,368.5
+RAW-0003,Alloy bar 36,Raw Material,Steel,Kg,WH-01,GST18,None,44.38
+ELC-0004,Relay 3,Electrical,Copper,Each,WH-04,GST18,None,47.75
+BRG-0005,Ball bearing 37,Bearings,Steel,Each,WH-02,GST18,None,100.22
+RAW-0006,Alloy bar 36,Raw Material,Steel,Kg,WH-01,GST18,None,210.34
+ELC-0007,Cable 19,Electrical,Copper,Each,WH-04,GST18,None,404.91
+FST-0008,Nut 29,Fasteners,Steel,Each,WH-02,GST18,None,170.79
+BRG-0009,Ball bearing 23,Bearings,Steel,Each,WH-02,GST18,None,52.0
+ELC-0010,Relay 24,Electrical,Copper,Each,WH-04,GST18,None,423.9
+LUB-0011,Engine oil 4,Lubricants,Oil,Litre,WH-05,GST18,Flammable,365.14
+LUB-0012,Grease 26,Lubricants,Oil,Litre,WH-05,GST18,Flammable,40.32
+SEL-0013,Oil seal 25,Seals,Rubber,Each,WH-03,GST18,None,289.1
+RAW-0014,Steel rod 4,Raw Material,Steel,Kg,WH-01,GST18,None,330.97
+ELC-0016,Connector 31,Electrical,Copper,Each,WH-04,GST18,None,318.21
+SEL-0017,O-ring 25,Seals,Rubber,Each,WH-03,GST18,None,178.28
+BRG-0019,Ball bearing 12,Bearings,Steel,Each,WH-02,GST18,None,231.67
+SEL-0021,O-ring 16,Seals,Rubber,Each,WH-03,GST18,None,411.08
+SEL-0022,Gasket 19,Seals,Rubber,Each,WH-03,GST18,None,34.03
+LUB-0023,Hydraulic oil 22,Lubricants,Oil,Litre,WH-05,GST18,Flammable,107.1
+ELC-0024,Connector 31,Electrical,Copper,Each,WH-04,GST18,None,72.29
+BRG-0025,Ball bearing 37,Bearings,Steel,Each,WH-02,GST18,None,269.95
+RAW-0026,Alloy bar 29,Raw Material,Steel,Kg,WH-01,GST18,None,449.01
+ELC-0027,Connector 16,Electrical,Copper,Each,WH-04,GST18,None,498.67
+BRG-0028,Roller bearing 7,Bearings,Steel,Each,WH-02,GST18,None,378.14
+FST-0029,Nut 12,Fasteners,Steel,Each,WH-02,GST18,None,396.25
+ELC-0030,Cable 6,Electrical,Copper,Each,WH-04,GST18,None,193.0
+LUB-0032,Grease 9,Lubricants,Oil,Litre,WH-05,GST18,Flammable,341.17
+LUB-0033,Engine oil 23,Lubricants,Oil,Litre,WH-05,GST18,Flammable,56.66
+ELC-0034,Relay 31,Electrical,Copper,Each,WH-04,GST18,None,2.62
+RAW-0035,Alloy bar 18,Raw Material,Steel,Kg,WH-01,GST18,None,485.97
+BRG-0036,Ball bearing 21,Bearings,Steel,Each,WH-02,GST18,None,420.99
+LUB-0037,Hydraulic oil 14,Lubricants,Oil,Litre,WH-05,GST18,Flammable,77.27
+BRG-0038,Ball bearing 40,Bearings,Steel,Each,WH-02,GST18,None,162.75
+FST-0039,Hex bolt 25,Fasteners,Steel,Each,WH-02,GST18,None,439.48
+LUB-0041,Grease 7,Lubricants,Oil,Litre,WH-05,GST18,Flammable,366.22
+FST-0042,Nut 10,Fasteners,Steel,Each,WH-02,GST18,None,330.22
+LUB-0043,Grease 18,Lubricants,Oil,Litre,WH-05,GST18,Flammable,264.31
+LUB-0044,Engine oil 15,Lubricants,Oil,Litre,WH-05,GST18,Flammable,464.53
+RAW-0045,Alloy bar 14,Raw Material,Steel,Kg,WH-01,GST18,None,356.76
+ELC-0046,Cable 25,Electrical,Copper,Each,WH-04,GST18,None,219.61
+LUB-0047,Engine oil 9,Lubricants,Oil,Litre,WH-05,GST18,Flammable,124.7
+FST-0048,Washer 3,Fasteners,Steel,Each,WH-02,GST18,None,294.57
+RAW-0050,Steel rod 16,Raw Material,Steel,Kg,WH-01,GST18,None,34.63
+FST-0051,Washer 6,Fasteners,Steel,Each,WH-02,GST18,None,257.56
+SEL-0052,Oil seal 33,Seals,Rubber,Each,WH-03,GST18,None,107.9
+BRG-0053,Roller bearing 17,Bearings,Steel,Each,WH-02,GST18,None,392.53
+ELC-0054,Relay 8,Electrical,Copper,Each,WH-04,GST18,None,49.37
+ELC-0055,Connector 29,Electrical,Copper,Each,WH-04,GST18,None,206.14
+RAW-0056,Steel rod 8,Raw Material,Steel,Kg,WH-01,GST18,None,31.25
+RAW-0057,Steel sheet 8,Raw Material,Steel,Kg,WH-01,GST18,None,125.08
+BRG-0058,Roller bearing 10,Bearings,Steel,Each,WH-02,GST18,None,211.52
+SEL-0059,Gasket 17,Seals,Rubber,Each,WH-03,GST18,None,437.37
+FST-0060,Screw 37,Fasteners,Steel,Each,WH-02,GST18,None,49.86
+RAW-0061,Alloy bar 2,Raw Material,Steel,Kg,WH-01,GST18,None,484.53
+BRG-0062,Ball bearing 28,Bearings,Steel,Each,WH-02,GST18,None,243.33
+BRG-0063,Roller bearing 5,Bearings,Steel,Each,WH-02,GST18,None,83.15
+FST-0064,Screw 18,Fasteners,Steel,Each,WH-02,GST18,None,463.33
+ELC-0065,Connector 29,Electrical,Copper,Each,WH-04,GST18,None,348.6
+SEL-0067,O-ring 5,Seals,Rubber,Each,WH-03,GST18,None,290.01
+LUB-0068,Grease 22,Lubricants,Oil,Litre,WH-05,GST18,Flammable,29.53
+LUB-0069,Engine oil 34,Lubricants,Oil,Litre,WH-05,GST18,Flammable,459.77
+LUB-0070,Grease 5,Lubricants,Oil,Litre,WH-05,GST18,Flammable,480.43
+FST-0071,Nut 6,Fasteners,Steel,Each,WH-02,GST18,None,297.92
+RAW-0072,Steel rod 27,Raw Material,Steel,Kg,WH-01,GST18,None,60.82
+LUB-0073,Grease 39,Lubricants,Oil,Litre,WH-05,GST18,Flammable,297.67
+LUB-0075,Hydraulic oil 22,Lubricants,Oil,Litre,WH-05,GST18,Flammable,467.42
+BRG-0076,Roller bearing 17,Bearings,Steel,Each,WH-02,GST18,None,133.54
+BRG-0077,Roller bearing 31,Bearings,Steel,Each,WH-02,GST18,None,158.77
+FST-0078,Hex bolt 31,Fasteners,Steel,Each,WH-02,GST18,None,310.96
+LUB-0080,Engine oil 10,Lubricants,Oil,Litre,WH-05,GST18,Flammable,466.7
+FST-0081,Nut 25,Fasteners,Steel,Each,WH-02,GST18,None,143.21
+ELC-0082,Cable 21,Electrical,Copper,Each,WH-04,GST18,None,306.23
+RAW-0083,Alloy bar 2,Raw Material,Steel,Kg,WH-01,GST18,None,334.26
+LUB-0084,Engine oil 8,Lubricants,Oil,Litre,WH-05,GST18,Flammable,469.53
+BRG-0085,Roller bearing 9,Bearings,Steel,Each,WH-02,GST18,None,444.97
+RAW-0086,Alloy bar 11,Raw Material,Steel,Kg,WH-01,GST18,None,136.9
+LUB-0087,Grease 23,Lubricants,Oil,Litre,WH-05,GST18,Flammable,102.6
+RAW-0088,Steel sheet 34,Raw Material,Steel,Kg,WH-01,GST18,None,244.78
+FST-0090,Hex bolt 23,Fasteners,Steel,Each,WH-02,GST18,None,385.79
+RAW-0091,Steel sheet 12,Raw Material,Steel,Kg,WH-01,GST18,None,370.87
+LUB-0092,Hydraulic oil 29,Lubricants,Oil,Litre,WH-05,GST18,Flammable,280.89
+FST-0093,Hex bolt 11,Fasteners,Steel,Each,WH-02,GST18,None,273.25
+SEL-0094,Oil seal 37,Seals,Rubber,Each,WH-03,GST18,None,74.9
+BRG-0095,Ball bearing 21,Bearings,Steel,Each,WH-02,GST18,None,182.96
+FST-0096,Washer 15,Fasteners,Steel,Each,WH-02,GST18,None,341.35
+RAW-0097,Steel rod 24,Raw Material,Steel,Kg,WH-01,GST18,None,390.28
+ELC-0098,Cable 11,Electrical,Copper,Each,WH-04,GST18,None,462.96
+BRG-0099,Ball bearing 13,Bearings,Steel,Each,WH-02,GST18,None,440.83
+FST-0100,Nut 23,Fasteners,Steel,Each,WH-02,GST18,None,391.41
+ELC-0101,Cable 17,Electrical,Copper,Each,WH-04,GST18,None,134.14
+RAW-0102,Steel rod 26,Raw Material,Steel,Kg,WH-01,GST18,None,436.21
+ELC-0103,Relay 14,Electrical,Copper,Each,WH-04,GST18,None,408.48
+BRG-0105,Ball bearing 3,Bearings,Steel,Each,WH-02,GST18,None,330.36
+ELC-0106,Connector 19,Electrical,Copper,Each,WH-04,GST18,None,432.31
+SEL-0107,Gasket 34,Seals,Rubber,Each,WH-03,GST18,None,200.44
+LUB-0108,Engine oil 3,Lubricants,Oil,Litre,WH-05,GST18,Flammable,58.56
+SEL-0109,O-ring 39,Seals,Rubber,Each,WH-03,GST18,None,481.3
+SEL-0110,O-ring 8,Seals,Rubber,Each,WH-03,GST18,None,298.69
+SEL-0111,Oil seal 22,Seals,Rubber,Each,WH-03,GST18,None,218.76
+LUB-0112,Grease 26,Lubricants,Oil,Litre,WH-05,GST18,Flammable,449.85
+BRG-0113,Roller bearing 4,Bearings,Steel,Each,WH-02,GST18,None,354.68
+RAW-0115,Steel sheet 22,Raw Material,Steel,Kg,WH-01,GST18,None,332.03
+FST-0116,Washer 34,Fasteners,Steel,Each,WH-02,GST18,None,155.33
+ELC-0117,Connector 27,Electrical,Copper,Each,WH-04,GST18,None,348.91
+LUB-0118,Grease 14,Lubricants,Oil,Litre,WH-05,GST18,Flammable,210.8
+ELC-0119,Cable 13,Electrical,Copper,Each,WH-04,GST18,None,308.14
+SEL-0120,Gasket 37,Seals,Rubber,Each,WH-03,GST18,None,417.03
+SEL-0121,Gasket 15,Seals,Rubber,Each,WH-03,GST18,None,215.51
+ELC-0123,Cable 15,Electrical,Copper,Each,WH-04,GST18,None,256.08
+RAW-0125,Alloy bar 23,Raw Material,Steel,Kg,WH-01,GST18,None,47.6
+BRG-0126,Roller bearing 16,Bearings,Steel,Each,WH-02,GST18,None,403.47
+ELC-0128,Cable 6,Electrical,Copper,Each,WH-04,GST18,None,228.25
+RAW-0129,Alloy bar 14,Raw Material,Steel,Kg,WH-01,GST18,None,359.45
+ELC-0130,Connector 27,Electrical,Copper,Each,WH-04,GST18,None,122.75
+RAW-0131,Alloy bar 2,Raw Material,Steel,Kg,WH-01,GST18,None,446.44
+FST-0132,Screw 16,Fasteners,Steel,Each,WH-02,GST18,None,88.77
+RAW-0133,Alloy bar 31,Raw Material,Steel,Kg,WH-01,GST18,None,26.06
+BRG-0134,Ball bearing 31,Bearings,Steel,Each,WH-02,GST18,None,67.54
+ELC-0135,Cable 35,Electrical,Copper,Each,WH-04,GST18,None,493.96
+LUB-0136,Engine oil 30,Lubricants,Oil,Litre,WH-05,GST18,Flammable,306.71
+RAW-0137,Alloy bar 29,Raw Material,Steel,Kg,WH-01,GST18,None,415.45
+LUB-0138,Engine oil 12,Lubricants,Oil,Litre,WH-05,GST18,Flammable,372.08
+ELC-0139,Connector 18,Electrical,Copper,Each,WH-04,GST18,None,376.14
+RAW-0140,Steel sheet 35,Raw Material,Steel,Kg,WH-01,GST18,None,242.81
+BRG-0141,Roller bearing 30,Bearings,Steel,Each,WH-02,GST18,None,39.66
+SEL-0142,O-ring 19,Seals,Rubber,Each,WH-03,GST18,None,168.59
+LUB-0143,Grease 10,Lubricants,Oil,Litre,WH-05,GST18,Flammable,76.26
+ELC-0144,Cable 11,Electrical,Copper,Each,WH-04,GST18,None,353.5
+FST-0145,Screw 28,Fasteners,Steel,Each,WH-02,GST18,None,166.11
+ELC-0147,Connector 39,Electrical,Copper,Each,WH-04,GST18,None,473.08
+ELC-0150,Cable 36,Electrical,Copper,Each,WH-04,GST18,None,400.13
+BRG-0151,Roller bearing 16,Bearings,Steel,Each,WH-02,GST18,None,137.19
+ELC-0152,Relay 26,Electrical,Copper,Each,WH-04,GST18,None,168.73
+RAW-0153,Steel sheet 12,Raw Material,Steel,Kg,WH-01,GST18,None,420.41
+BRG-0154,Ball bearing 27,Bearings,Steel,Each,WH-02,GST18,None,296.35
+RAW-0155,Steel rod 7,Raw Material,Steel,Kg,WH-01,GST18,None,321.73
+BRG-0156,Roller bearing 13,Bearings,Steel,Each,WH-02,GST18,None,26.09
+ELC-0157,Connector 15,Electrical,Copper,Each,WH-04,GST18,None,227.89
+SEL-0158,Gasket 19,Seals,Rubber,Each,WH-03,GST18,None,376.25
+ELC-0159,Connector 7,Electrical,Copper,Each,WH-04,GST18,None,235.68
+RAW-0160,Alloy bar 5,Raw Material,Steel,Kg,WH-01,GST18,None,499.95
+SEL-0161,O-ring 6,Seals,Rubber,Each,WH-03,GST18,None,390.84
+RAW-0162,Steel rod 3,Raw Material,Steel,Kg,WH-01,GST18,None,474.86
+ELC-0164,Cable 9,Electrical,Copper,Each,WH-04,GST18,None,282.42
+BRG-0165,Roller bearing 18,Bearings,Steel,Each,WH-02,GST18,None,383.68
+BRG-0166,Ball bearing 12,Bearings,Steel,Each,WH-02,GST18,None,482.4
+FST-0167,Hex bolt 21,Fasteners,Steel,Each,WH-02,GST18,None,288.32
+ELC-0168,Connector 14,Electrical,Copper,Each,WH-04,GST18,None,38.92
+RAW-0169,Alloy bar 17,Raw Material,Steel,Kg,WH-01,GST18,None,51.85
+SEL-0170,Oil seal 40,Seals,Rubber,Each,WH-03,GST18,None,402.96
+LUB-0171,Grease 24,Lubricants,Oil,Litre,WH-05,GST18,Flammable,266.84
+RAW-0172,Steel sheet 6,Raw Material,Steel,Kg,WH-01,GST18,None,253.47
+SEL-0173,O-ring 28,Seals,Rubber,Each,WH-03,GST18,None,411.34
+FST-0174,Screw 25,Fasteners,Steel,Each,WH-02,GST18,None,318.16
+ELC-0175,Cable 11,Electrical,Copper,Each,WH-04,GST18,None,218.31
+RAW-0176,Alloy bar 19,Raw Material,Steel,Kg,WH-01,GST18,None,308.34
+RAW-0178,Alloy bar 19,Raw Material,Steel,Kg,WH-01,GST18,None,161.83
+BRG-0179,Ball bearing 19,Bearings,Steel,Each,WH-02,GST18,None,440.93
+BRG-0180,Roller bearing 38,Bearings,Steel,Each,WH-02,GST18,None,305.56
+ELC-0181,Connector 3,Electrical,Copper,Each,WH-04,GST18,None,247.66
+SEL-0182,O-ring 33,Seals,Rubber,Each,WH-03,GST18,None,106.85
+SEL-0183,Gasket 19,Seals,Rubber,Each,WH-03,GST18,None,440.28
+RAW-0184,Steel sheet 37,Raw Material,Steel,Kg,WH-01,GST18,None,6.07
+BRG-0185,Ball bearing 17,Bearings,Steel,Each,WH-02,GST18,None,360.32
+ELC-0186,Cable 17,Electrical,Copper,Each,WH-04,GST18,None,345.61
+RAW-0187,Alloy bar 33,Raw Material,Steel,Kg,WH-01,GST18,None,224.64
+FST-0188,Hex bolt 20,Fasteners,Steel,Each,WH-02,GST18,None,111.58
+RAW-0189,Steel rod 21,Raw Material,Steel,Kg,WH-01,GST18,None,332.32
+SEL-0190,Gasket 37,Seals,Rubber,Each,WH-03,GST18,None,265.93
+ELC-0191,Cable 37,Electrical,Copper,Each,WH-04,GST18,None,166.06
+RAW-0192,Steel sheet 19,Raw Material,Steel,Kg,WH-01,GST18,None,154.0
+BRG-0193,Ball bearing 14,Bearings,Steel,Each,WH-02,GST18,None,158.46
+RAW-0194,Alloy bar 13,Raw Material,Steel,Kg,WH-01,GST18,None,96.58
+RAW-0195,Steel sheet 19,Raw Material,Steel,Kg,WH-01,GST18,None,362.57
+LUB-0196,Hydraulic oil 20,Lubricants,Oil,Litre,WH-05,GST18,Flammable,490.27
+BRG-0197,Roller bearing 16,Bearings,Steel,Each,WH-02,GST18,None,181.08
+SEL-0198,O-ring 36,Seals,Rubber,Each,WH-03,GST18,None,64.16
+FST-0199,Hex bolt 37,Fasteners,Steel,Each,WH-02,GST18,None,146.78
+BRG-0200,Roller bearing 8,Bearings,Steel,Each,WH-02,GST18,None,436.49

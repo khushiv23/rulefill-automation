@@ -1,0 +1,21 @@
+csv_row,item_code,reasons
+16,RAW-0001,duplicate item_code: RAW-0001
+19,RAW-0018,description is blank
+21,SEL-0020,item_group 'Fastners' is not a known value
+32,LUB-0031,item_group 'Fastners' is not a known value
+41,SEL-0040,item_group 'Fastners' is not a known value
+50,BRG-0049,description is blank
+67,RAW-0066,unit_price must be greater than 0
+75,LUB-0074,item_group 'Fastners' is not a known value
+80,RAW-0001,duplicate item_code: RAW-0001
+90,FST-0089,item_group 'Fastners' is not a known value
+105,RAW-0001,duplicate item_code: RAW-0001
+115,FST-0114,unit_price must be greater than 0
+123,LUB-0122,description is blank
+125,RAW-0001,duplicate item_code: RAW-0001
+128,BRG-0127,unit_price must be greater than 0
+147,ELC-0146,description is blank
+149,FST-0148,unit_price must be greater than 0
+150,SEL-0149,description is blank
+164,RAW-0001,duplicate item_code: RAW-0001
+178,LUB-0177,unit_price must be greater than 0
