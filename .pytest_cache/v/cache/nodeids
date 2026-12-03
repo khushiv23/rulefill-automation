@@ -1,0 +1,13 @@
+[
+  "tests/test_rule_engine.py::test_all_planted_errors_are_caught",
+  "tests/test_rule_engine.py::test_blank_description_is_rejected",
+  "tests/test_rule_engine.py::test_duplicate_item_code_is_rejected",
+  "tests/test_rule_engine.py::test_existing_values_are_never_overwritten",
+  "tests/test_rule_engine.py::test_fasteners_rule_fills_blank_fields",
+  "tests/test_rule_engine.py::test_good_row_has_no_errors",
+  "tests/test_rule_engine.py::test_lubricant_gets_flammable_hazard_class",
+  "tests/test_rule_engine.py::test_negative_price_is_rejected",
+  "tests/test_rule_engine.py::test_non_numeric_price_is_rejected",
+  "tests/test_rule_engine.py::test_raw_material_steel_uses_kg",
+  "tests/test_rule_engine.py::test_unknown_group_is_rejected"
+]
